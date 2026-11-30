@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jake E. Comedero | Educational Tour Solicitation</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        },
+                        gcash: '#007DFE',
+                        gotyme: '#00E5D1'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printable-letter, #printable-letter * {
+                visibility: visible;
+            }
+            #printable-letter {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                box-shadow: none !important;
+                border: none !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-100 selection:text-brand-800">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm no-print">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 text-slate-900 font-semibold text-base sm:text-lg">
+                <span class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center font-bold text-sm">JC</span>
+                <span>Jake E. Comedero</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-brand-600 transition-colors">About Me</a>
+                <a href="#letter" class="hover:text-brand-600 transition-colors">Solicitation Letter</a>
+                <a href="#contact" class="hover:text-brand-600 transition-colors">Contact</a>
+                <a href="#donate" class="px-4 py-2 rounded-lg bg-brand-600 text-white hover:bg-brand-700 transition-colors shadow-sm">
+                    Donate / Scan QR
+                </a>
+            </nav>
+
+            <!-- Mobile CTA Button -->
+            <div class="flex md:hidden">
+                <a href="#donate" class="px-3.5 py-2 rounded-lg bg-brand-600 text-white text-xs font-medium hover:bg-brand-700 transition-colors">
+                    Scan QR
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- 1. Hero / Profile Section -->
+        <section class="bg-white border-b border-slate-200 py-12 sm:py-16">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+                    <!-- Profile Picture (Centered on Jake) -->
+                    <div class="shrink-0">
+                        <div class="relative w-44 h-44 sm:w-52 sm:h-52 rounded-2xl overflow-hidden shadow-md border border-slate-200 bg-slate-100">
+                            <img 
+                                src="profile.jpg" 
+                                alt="Jake E. Comedero" 
+                                style="object-fit: cover; object-position: 62% 58%; transform: scale(1.38); transform-origin: 62% 58%;"
+                                class="w-full h-full"
+                                onerror="if (!this.dataset.retried) { this.dataset.retried = 'true'; this.src = 'b70d7f5d-6aeb-460f-acc4-d04c49bc20d2.jpg'; } else { this.onerror = null; this.src = 'https://placehold.co/400x400/e2e8f0/475569?text=Jake+E.+Comedero'; }"
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Intro Text -->
+                    <div class="text-center md:text-left flex-1">
+                        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-semibold mb-3 border border-brand-100">
+                            <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+                            <span>Educational Tour Fundraiser • January 2027</span>
+                        </div>
+                        <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight mb-2">
+                            Jake E. Comedero
+                        </h1>
+                        <p class="text-base sm:text-lg text-slate-600 font-medium mb-4">
+                            BSIT – 3rd Year Student | Bachelor of Science in Information Technology
+                        </p>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl mb-6">
+                            Thank you for taking a moment to visit my page. I am respectfully knocking on your kind heart for financial assistance—in any amount—to help me participate in our upcoming educational tour this January 2027.
+                        </p>
+
+                        <!-- Action Buttons -->
+                        <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center md:justify-start gap-3">
+                            <a href="#donate" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-brand-600 text-white font-semibold text-sm hover:bg-brand-700 transition-all shadow-sm">
+                                <i data-lucide="qr-code" class="w-4 h-4"></i>
+                                <span>Support My Educational Tour</span>
+                            </a>
+                            <a href="#letter" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-slate-100 text-slate-700 font-semibold text-sm hover:bg-slate-200 transition-all">
+                                <i data-lucide="file-text" class="w-4 h-4"></i>
+                                <span>Read My Letter</span>
+                            </a>
+                            <a href="https://www.facebook.com/share/1E8FoVPnLn/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-blue-50 text-[#1877F2] border border-blue-200 font-semibold text-sm hover:bg-blue-100 transition-all">
+                                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                                <span>Message on Facebook</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Date/Time Countdown & Percentage-Only Support Progress Indicators -->
+                <div class="mt-10 pt-8 border-t border-slate-100 grid grid-cols-1 lg:grid-cols-2 gap-5">
+                    <!-- Indicator 1: Live Date/Time & Countdown to January 2027 -->
+                    <div class="bg-slate-50 rounded-2xl p-5 sm:p-6 border border-slate-200/80 flex flex-col justify-between">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-600">
+                                <i data-lucide="clock" class="w-4 h-4 text-brand-600"></i>
+                                <span>Current Date & Time</span>
+                            </span>
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">
+                                <i data-lucide="calendar-clock" class="w-3.5 h-3.5 text-amber-600"></i>
+                                <span>Target Deadline: January 2027</span>
+                            </span>
+                        </div>
+
+                        <p id="live-datetime" class="text-sm sm:text-base font-semibold text-slate-900 mb-4">
+                            Loading current date & time...
+                        </p>
+
+                        <!-- Countdown Boxes -->
+                        <div class="grid grid-cols-4 gap-2 sm:gap-3 text-center">
+                            <div class="bg-white rounded-xl py-2.5 px-2 border border-slate-200 shadow-xs">
+                                <span id="cd-days" class="block text-lg sm:text-xl font-bold text-slate-900 tabular-nums">--</span>
+                                <span class="block text-[10px] sm:text-xs font-medium text-slate-500 uppercase tracking-wide">Days</span>
+                            </div>
+                            <div class="bg-white rounded-xl py-2.5 px-2 border border-slate-200 shadow-xs">
+                                <span id="cd-hours" class="block text-lg sm:text-xl font-bold text-slate-900 tabular-nums">--</span>
+                                <span class="block text-[10px] sm:text-xs font-medium text-slate-500 uppercase tracking-wide">Hours</span>
+                            </div>
+                            <div class="bg-white rounded-xl py-2.5 px-2 border border-slate-200 shadow-xs">
+                                <span id="cd-minutes" class="block text-lg sm:text-xl font-bold text-slate-900 tabular-nums">--</span>
+                                <span class="block text-[10px] sm:text-xs font-medium text-slate-500 uppercase tracking-wide">Mins</span>
+                            </div>
+                            <div class="bg-white rounded-xl py-2.5 px-2 border border-slate-200 shadow-xs">
+                                <span id="cd-seconds" class="block text-lg sm:text-xl font-bold text-brand-600 tabular-nums">--</span>
+                                <span class="block text-[10px] sm:text-xs font-medium text-slate-500 uppercase tracking-wide">Secs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Indicator 2: Percentage-Only Support Progress (Starts at 0%, hides exact goal) -->
+                    <div class="bg-slate-50 rounded-2xl p-5 sm:p-6 border border-slate-200/80 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-600">
+                                    <i data-lucide="trending-up" class="w-4 h-4 text-emerald-600"></i>
+                                    <span>Educational Tour Support Progress</span>
+                                </span>
+                                <span id="support-status-badge" class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold">
+                                    Just Started
+                                </span>
+                            </div>
+
+                            <div class="flex items-baseline justify-between gap-2 mt-3 mb-2">
+                                <div class="flex items-baseline gap-2">
+                                    <span id="support-percent-display" class="text-3xl sm:text-4xl font-bold text-slate-900 tabular-nums">0%</span>
+                                    <span class="text-xs sm:text-sm font-medium text-slate-600">of Educational Tour Goal Reached</span>
+                                </div>
+                                <span class="text-xs font-semibold text-slate-400">Goal: 100%</span>
+                            </div>
+
+                            <!-- Progress Bar Track -->
+                            <div class="w-full h-3.5 bg-slate-200 rounded-full overflow-hidden p-0.5 border border-slate-300/60">
+                                <div 
+                                    id="support-progress-bar" 
+                                    class="h-full bg-gradient-to-r from-brand-600 to-emerald-500 rounded-full transition-all duration-700 ease-out"
+                                    style="width: 0%;"
+                                    role="progressbar"
+                                    aria-valuenow="0"
+                                    aria-valuemin="0"
+                                    aria-valuemax="100"
+                                ></div>
+                            </div>
+                        </div>
+
+                        <p class="text-xs text-slate-600 mt-4 leading-relaxed flex items-start gap-1.5">
+                            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-600 shrink-0 mt-0.5"></i>
+                            <span>Starting at <strong>0%</strong>—every single contribution, no matter the amount, helps move this bar closer to <strong>100%</strong> before January 2027.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Me & Why This Tour Matters -->
+        <section id="about" class="py-12 sm:py-16">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">About Me & Why This Tour Matters</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">
+                        A brief background on who I am as a student and how your support directly contributes to my academic growth.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <!-- Personal Introduction Card -->
+                    <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center mb-4">
+                            <i data-lucide="user-check" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-3">Who I Am</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
+                            Hello! I am <strong>Jake E. Comedero</strong>, a dedicated 3rd-year Bachelor of Science in Information Technology (BSIT) student. I am passionate about learning how technology, software systems, and digital solutions are built and managed in real-world environments.
+                        </p>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            As a student working hard to complete my degree, I strive to make the most of every learning opportunity that prepares me for a future career in the IT industry while easing the financial burden on my family.
+                        </p>
+                    </div>
+
+                    <!-- Purpose of the Educational Tour Card -->
+                    <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
+                            <i data-lucide="compass" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-3">Purpose of the January 2027 Tour</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
+                            Our upcoming educational tour in <strong>January 2027</strong> is an important academic requirement designed to bridge the gap between classroom lessons and actual industry practices.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-600">
+                            <li class="flex items-start gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                                <span>Gain firsthand exposure to real-world IT workplaces and operations.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                                <span>Attend technical seminars and learn from experienced professionals.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                                <span>Fulfill a major 3rd-year curriculum requirement for graduation.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Transparent Fund Allocation -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+                        <i data-lucide="shield-check" class="w-5 h-5 text-brand-600"></i>
+                        <span>Where Your Support Goes</span>
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                            <div class="flex items-center gap-2 text-slate-900 font-semibold text-sm mb-1">
+                                <i data-lucide="bus" class="w-4 h-4 text-brand-600"></i>
+                                <span>Transportation & Travel</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Covers round-trip transit and local travel expenses throughout the scheduled educational itinerary.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                            <div class="flex items-center gap-2 text-slate-900 font-semibold text-sm mb-1">
+                                <i data-lucide="home" class="w-4 h-4 text-brand-600"></i>
+                                <span>Accommodation & Meals</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Helps cover safe lodging and basic daily meals during the duration of the tour.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                            <div class="flex items-center gap-2 text-slate-900 font-semibold text-sm mb-1">
+                                <i data-lucide="award" class="w-4 h-4 text-brand-600"></i>
+                                <span>Seminar & Visit Fees</span>
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Covers registration fees for industry visits, workshops, and educational materials.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Official Solicitation Letter Section -->
+        <section id="letter" class="py-12 sm:py-16 bg-slate-100/70 border-y border-slate-200">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 no-print">
+                    <div>
+                        <h2 class="text-2xl font-bold text-slate-900">Solicitation Letter</h2>
+                        <p class="text-sm text-slate-600">Formal appeal for educational tour support</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="copyLetter()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white border border-slate-300 text-slate-700 text-xs font-medium hover:bg-slate-50 transition-colors shadow-sm">
+                            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                            <span>Copy Letter</span>
+                        </button>
+                        <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white border border-slate-300 text-slate-700 text-xs font-medium hover:bg-slate-50 transition-colors shadow-sm">
+                            <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+                            <span>Print</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Letter Paper Card -->
+                <article id="printable-letter" class="bg-white rounded-2xl p-6 sm:p-10 md:p-12 border border-slate-200 shadow-sm text-slate-800 leading-relaxed text-sm sm:text-base">
+                    <p class="text-slate-500 mb-6 font-medium">November 30, 2026</p>
+
+                    <p class="font-bold text-slate-900 mb-4">To Whom It May Concern:</p>
+
+                    <p class="mb-4">Good day!</p>
+
+                    <p class="mb-4">
+                        My name is <strong>Jake E. Comedero</strong>, and I am currently a <strong>3rd-year Bachelor of Science in Information Technology (BSIT)</strong> student. I am writing this letter to respectfully ask for your kind financial support for my upcoming <strong>educational tour</strong> this coming <strong>January 2027</strong>.
+                    </p>
+
+                    <p class="mb-4">
+                        This educational tour is an important part of my academic requirements, aimed at helping me gain practical knowledge and real-world exposure in my field of study. To help cover the necessary travel and participation costs of this trip, I am humbly knocking on your generous heart for assistance.
+                    </p>
+
+                    <p class="mb-6">
+                        <strong>Any amount</strong> that you can share will be deeply appreciated and will go a long way in helping me participate in this valuable learning experience.
+                    </p>
+
+                    <p class="mb-8">
+                        Thank you very much for your time, kindness, and support for my education. God bless!
+                    </p>
+
+                    <div class="pt-2">
+                        <p class="mb-6">Respectfully yours,</p>
+                        <p class="font-bold text-slate-900 text-base sm:text-lg">Jake E. Comedero</p>
+                        <p class="text-slate-600 text-sm">BSIT – 3rd Year Student</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. Easy Donation & QR Code Section -->
+        <section id="donate" class="py-12 sm:py-16">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="inline-block px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-semibold mb-2 border border-brand-100">
+                        Fast & Direct Support (InstaPay Supported)
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">Scan to Donate via GCash or GoTyme Bank</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">
+                        Choose your preferred payment method below. Both QR codes support <strong>InstaPay</strong> transfers from any Philippine bank or e-wallet. No amount is too small—every peso helps!
+                    </p>
+                </div>
+
+                <!-- Side-by-Side Payment Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-8 items-stretch">
+                    <!-- Card 1: GCash -->
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+                        <!-- Header & QR Display -->
+                        <div class="bg-gcash p-6 flex flex-col items-center justify-between text-white">
+                            <div class="w-full flex items-center justify-between gap-2 mb-4">
+                                <div>
+                                    <span class="block text-[10px] font-bold uppercase tracking-wider text-white/80">Option 1 • E-Wallet</span>
+                                    <span class="font-bold text-lg tracking-tight">GCash</span>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-white/20 text-white text-xs font-semibold">InstaPay QR</span>
+                            </div>
+
+                            <div class="bg-white p-3.5 rounded-2xl shadow-md max-w-[240px] w-full text-center">
+                                <span class="block text-[11px] font-bold uppercase tracking-wider text-gcash mb-2">Scan to Donate via GCash</span>
+                                <img 
+                                    id="gcash-qr-img"
+                                    src="gcash.jpg" 
+                                    alt="Jake E. Comedero GCash QR Code" 
+                                    class="w-full h-64 rounded-xl object-contain mx-auto"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/300x450/007DFE/ffffff?text=GCash+QR+Code';"
+                                >
+                                <span class="block text-[11px] font-medium text-slate-500 mt-2">Verified GCash Account</span>
+                            </div>
+
+                            <a 
+                                href="gcash.jpg" 
+                                download="Jake_Comedero_GCash_QR.jpg"
+                                class="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs sm:text-sm font-medium transition-colors backdrop-blur-sm border border-white/25"
+                            >
+                                <i data-lucide="download" class="w-4 h-4"></i>
+                                <span>Save / Download GCash QR</span>
+                            </a>
+                        </div>
+
+                        <!-- GCash Account Details -->
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">GCash Account Details</h3>
+                                <div class="space-y-3">
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                        <span class="block text-xs text-slate-500 mb-0.5">Account Name</span>
+                                        <span class="font-bold text-slate-900 text-sm sm:text-base">JA*E C. <span class="text-xs font-normal text-slate-500">(Jake E. Comedero)</span></span>
+                                    </div>
+
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                        <span class="block text-xs text-slate-500 mb-0.5">Mobile Number</span>
+                                        <div class="flex items-center justify-between gap-2">
+                                            <span class="font-mono font-semibold text-slate-800 text-sm">+63 967 933 4022</span>
+                                            <span class="text-[11px] text-gcash font-medium bg-blue-50 px-2 py-0.5 rounded border border-blue-100">Scan QR</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                        <span class="block text-xs text-slate-500 mb-0.5">GCash User ID</span>
+                                        <span class="font-mono font-semibold text-slate-800 text-sm">•••••••••••0VXTWM</span>
+                                    </div>
+
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                        <span class="block text-xs text-slate-500 mb-0.5">Payment Method</span>
+                                        <span class="font-semibold text-slate-800 text-sm">GCash App / Any InstaPay App</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: GoTyme Bank -->
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+                        <!-- Header & QR Display -->
+                        <div class="bg-slate-900 p-6 flex flex-col items-center justify-between text-white">
+                            <div class="w-full flex items-center justify-between gap-2 mb-4">
+                                <div>
+                                    <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Option 2 • Bank Transfer</span>
+                                    <span class="font-bold text-lg tracking-tight text-gotyme">GoTyme Bank</span>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-gotyme/15 text-gotyme text-xs font-semibold border border-gotyme/30">InstaPay QR</span>
+                            </div>
+
+                            <div class="bg-white p-3.5 rounded-2xl shadow-md max-w-[240px] w-full text-center">
+                                <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-800 mb-2">Scan to Donate via GoTyme Bank</span>
+                                <img 
+                                    id="gotyme-qr-img"
+                                    src="gotymebank.jpg" 
+                                    alt="Jake Comedero GoTyme Bank QR Code" 
+                                    class="w-full h-64 rounded-xl object-contain mx-auto"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/300x400/0f172a/00E5D1?text=GoTyme+Bank+QR';"
+                                >
+                                <span class="block text-[11px] font-medium text-slate-500 mt-2">Verified GoTyme Account</span>
+                            </div>
+
+                            <a 
+                                href="gotymebank.jpg" 
+                                download="Jake_Comedero_GoTyme_QR.jpg"
+                                class="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-medium transition-colors backdrop-blur-sm border border-white/20"
+                            >
+                                <i data-lucide="download" class="w-4 h-4 text-gotyme"></i>
+                                <span>Save / Download GoTyme QR</span>
+                            </a>
+                        </div>
+
+                        <!-- GoTyme Account Details -->
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">GoTyme Bank Account Details</h3>
+                                <div class="space-y-3">
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                        <span class="block text-xs text-slate-500 mb-0.5">Account Name</span>
+                                        <span class="font-bold text-slate-900 text-sm sm:text-base">JAKE COMEDERO</span>
+                                    </div>
+
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                        <span class="block text-xs text-slate-500 mb-0.5">Account Number</span>
+                                        <div class="flex items-center justify-between gap-2">
+                                            <span class="font-mono font-semibold text-slate-800 text-sm">015244461799</span>
+                                            <span class="text-[11px] text-teal-700 font-medium bg-teal-50 px-2 py-0.5 rounded border border-teal-100">Scan QR</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                        <span class="block text-xs text-slate-500 mb-0.5">Bank / Network</span>
+                                        <span class="font-semibold text-slate-800 text-sm">GoTyme Bank (InstaPay)</span>
+                                    </div>
+
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                        <span class="block text-xs text-slate-500 mb-0.5">Payment Method</span>
+                                        <span class="font-semibold text-slate-800 text-sm">GoTyme App / Any Bank or E-Wallet</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- How to Donate & Donor Appreciation Box -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+                        <div class="flex-1">
+                            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-700 mb-2 flex items-center gap-2">
+                                <i data-lucide="smartphone" class="w-4 h-4 text-brand-600"></i>
+                                <span>How to Donate Using Your Phone</span>
+                            </h3>
+                            <ol class="text-xs sm:text-sm text-slate-600 space-y-1.5 list-decimal list-inside">
+                                <li>Tap <strong>Save / Download QR</strong> on either GCash or GoTyme Bank (or take a screenshot).</li>
+                                <li>Open your <strong>GCash</strong>, <strong>GoTyme Bank</strong>, or any banking app and tap <strong>Scan / Pay QR</strong>.</li>
+                                <li>Select <strong>Upload QR from Gallery</strong>, choose the saved image, and enter any amount.</li>
+                            </ol>
+                        </div>
+
+                        <div class="shrink-0 w-full md:w-auto">
+                            <button 
+                                onclick="openThankYouModal()"
+                                class="w-full md:w-auto py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 shadow-sm"
+                            >
+                                <i data-lucide="heart" class="w-4 h-4"></i>
+                                <span>I've Sent Support / Leave a Note</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Questions or Clarifications / Direct Facebook Contact Box -->
+                <div id="contact" class="mt-6 bg-blue-50/70 rounded-2xl border border-blue-200/80 p-6 sm:p-8">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-5">
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-[#1877F2] text-white flex items-center justify-center shrink-0 shadow-sm mt-0.5">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Have Questions or Clarifications?</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed max-w-2xl">
+                                    If you have any questions or clarifications about my upcoming educational tour, please feel free to reach out and message me directly on Facebook.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="shrink-0 w-full md:w-auto">
+                            <a 
+                                href="https://www.facebook.com/share/1E8FoVPnLn/" 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                class="w-full md:w-auto py-3 px-6 rounded-xl bg-[#1877F2] hover:bg-[#166FE5] text-white font-semibold text-sm transition-colors inline-flex items-center justify-center gap-2 shadow-sm"
+                            >
+                                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                                <span>Message Jake on Facebook</span>
+                                <i data-lucide="external-link" class="w-3.5 h-3.5 opacity-90"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 5. Footer -->
+    <footer class="bg-white border-t border-slate-200 py-10 no-print">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-bold text-slate-900 text-base mb-1">Jake E. Comedero</p>
+            <p class="text-slate-500 text-xs sm:text-sm mb-4">BSIT – 3rd Year Student • Educational Tour Fundraiser (January 2027)</p>
+            <p class="text-slate-600 text-xs sm:text-sm max-w-lg mx-auto mb-6">
+                Thank you so much for visiting my page and supporting my education. If you have any questions or clarifications about my educational tour, feel free to message me on Facebook.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-xs text-slate-500">
+                <a href="https://www.facebook.com/share/1E8FoVPnLn/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-[#1877F2] font-semibold hover:underline">
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                    <span>Facebook Profile</span>
+                </a>
+                <span class="hidden sm:inline">•</span>
+                <span class="inline-flex items-center gap-1.5">
+                    <i data-lucide="smartphone" class="w-3.5 h-3.5 text-slate-400"></i>
+                    <span>GCash: +63 967 933 4022</span>
+                </span>
+                <span class="hidden sm:inline">•</span>
+                <span class="inline-flex items-center gap-1.5">
+                    <i data-lucide="landmark" class="w-3.5 h-3.5 text-slate-400"></i>
+                    <span>GoTyme Bank: 015244461799</span>
+                </span>
+                <span class="hidden sm:inline">•</span>
+                <span class="inline-flex items-center gap-1.5">
+                    <i data-lucide="calendar" class="w-3.5 h-3.5 text-slate-400"></i>
+                    <span>Tour Date: January 2027</span>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification (Replaces alert) -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-slate-900 text-white px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 text-sm font-medium">
+            <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
+            <span id="toast-message">Copied to clipboard!</span>
+        </div>
+    </div>
+
+    <!-- Appreciation & Note Modal -->
+    <div id="thank-you-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-xl border border-slate-200 relative animate-fade-in">
+            <button onclick="closeThankYouModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 p-1 rounded-lg">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div id="modal-form-view">
+                <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
+                    <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-1">Maraming Salamat Po!</h3>
+                <p class="text-sm text-slate-600 mb-5">
+                    Thank you so much for supporting my educational tour! Feel free to leave your name or a short encouraging message below.
+                </p>
+
+                <form onsubmit="submitSupportNote(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Your Name (Optional)</label>
+                        <input type="text" id="donor-name" placeholder="e.g., Juan Dela Cruz / Anonymous" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Short Message / Encouragement (Optional)</label>
+                        <textarea id="donor-message" rows="3" placeholder="Good luck on your educational tour, Jake!" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500"></textarea>
+                    </div>
+                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-between gap-3">
+                        <label for="update-progress-checkbox" class="text-xs text-slate-600 leading-snug cursor-pointer">
+                            Add a <strong class="text-slate-800">+5%</strong> support boost to the page progress indicator
+                        </label>
+                        <input type="checkbox" id="update-progress-checkbox" checked class="w-4 h-4 rounded border-slate-300 text-brand-600 focus:ring-brand-500 cursor-pointer">
+                    </div>
+                    <div class="flex items-center justify-end gap-2 pt-2">
+                        <button type="button" onclick="closeThankYouModal()" class="px-4 py-2.5 rounded-xl text-slate-600 text-sm font-medium hover:bg-slate-100">
+                            Close
+                        </button>
+                        <button type="submit" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-sm">
+                            Send Note
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="modal-success-view" class="hidden text-center py-4">
+                <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="check" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-2">Thank You So Much!</h3>
+                <p id="personal-thank-you-text" class="text-sm text-slate-600 leading-relaxed mb-6">
+                    Your generosity and support mean a lot to me and my family. God bless you abundantly!
+                </p>
+                <button onclick="closeThankYouModal()" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800">
+                    Back to Page
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // ==========================================
+        // 1. LIVE DATE/TIME & JANUARY 2027 COUNTDOWN
+        // ==========================================
+        // Target Deadline: January 1, 2027 00:00:00 (Philippine Standard Time UTC+8)
+        const DEADLINE_DATE = new Date('2027-01-01T00:00:00+08:00').getTime();
+
+        function updateClockAndCountdown() {
+            const now = new Date();
+
+            // Format live current date and time nicely
+            try {
+                const dateOptions = {
+                    timeZone: 'Asia/Manila',
+                    weekday: 'long',
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric'
+                };
+                const timeOptions = {
+                    timeZone: 'Asia/Manila',
+                    hour: 'numeric',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: true
+                };
+                const formattedDate = now.toLocaleDateString('en-US', dateOptions);
+                const formattedTime = now.toLocaleTimeString('en-US', timeOptions);
+                document.getElementById('live-datetime').textContent = `${formattedDate} • ${formattedTime}`;
+            } catch (e) {
+                document.getElementById('live-datetime').textContent = now.toLocaleString();
+            }
+
+            // Calculate remaining time until January 2027
+            const distance = DEADLINE_DATE - now.getTime();
+
+            if (distance <= 0) {
+                document.getElementById('cd-days').textContent = '00';
+                document.getElementById('cd-hours').textContent = '00';
+                document.getElementById('cd-minutes').textContent = '00';
+                document.getElementById('cd-seconds').textContent = '00';
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+        }
+
+        updateClockAndCountdown();
+        setInterval(updateClockAndCountdown, 1000);
+
+        // ==========================================
+        // 2. PERCENTAGE-ONLY SUPPORT PROGRESS (Starts at 0%)
+        // ==========================================
+        // Internal calculation config (never displayed as a peso figure on the page)
+        const INTERNAL_GOAL = 15000;
+        let currentRaised = 0; // Update this value as donations arrive; UI only displays %
+
+        function renderSupportProgress() {
+            const rawPercent = (currentRaised / INTERNAL_GOAL) * 100;
+            const displayPercent = Math.min(100, Math.max(0, Math.round(rawPercent)));
+
+            const percentEl = document.getElementById('support-percent-display');
+            const barEl = document.getElementById('support-progress-bar');
+            const badgeEl = document.getElementById('support-status-badge');
+
+            if (percentEl && barEl) {
+                percentEl.textContent = `${displayPercent}%`;
+                barEl.style.width = `${displayPercent}%`;
+                barEl.setAttribute('aria-valuenow', displayPercent);
+            }
+
+            if (badgeEl) {
+                if (displayPercent >= 100) {
+                    badgeEl.textContent = 'Goal Reached!';
+                } else if (displayPercent > 0) {
+                    badgeEl.textContent = 'In Progress';
+                } else {
+                    badgeEl.textContent = 'Starting at 0%';
+                }
+            }
+        }
+
+        renderSupportProgress();
+
+        // Toast helper
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // Copy solicitation letter text using document.execCommand('copy')
+        function copyLetter() {
+            const letterText = `November 30, 2026
+
+To Whom It May Concern:
+
+Good day!
+
+My name is Jake E. Comedero, and I am currently a 3rd-year Bachelor of Science in Information Technology (BSIT) student. I am writing this letter to respectfully ask for your kind financial support for my upcoming educational tour this coming January 2027.
+
+This educational tour is an important part of my academic requirements, aimed at helping me gain practical knowledge and real-world exposure in my field of study. To help cover the necessary travel and participation costs of this trip, I am humbly knocking on your generous heart for assistance.
+
+Any amount that you can share will be deeply appreciated and will go a long way in helping me participate in this valuable learning experience.
+
+Thank you very much for your time, kindness, and support for my education. God bless!
+
+Respectfully yours,
+
+Jake E. Comedero
+BSIT – 3rd Year Student`;
+
+            const tempTextarea = document.createElement('textarea');
+            tempTextarea.value = letterText;
+            document.body.appendChild(tempTextarea);
+            tempTextarea.select();
+            try {
+                document.execCommand('copy');
+                showToast('Solicitation letter copied to clipboard!');
+            } catch (err) {
+                showToast('Unable to copy text.');
+            }
+            document.body.removeChild(tempTextarea);
+        }
+
+        // Modal controls
+        function openThankYouModal() {
+            const modal = document.getElementById('thank-you-modal');
+            document.getElementById('modal-form-view').classList.remove('hidden');
+            document.getElementById('modal-success-view').classList.add('hidden');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeThankYouModal() {
+            const modal = document.getElementById('thank-you-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitSupportNote(event) {
+            event.preventDefault();
+            const donorName = document.getElementById('donor-name').value.trim();
+            const shouldBoost = document.getElementById('update-progress-checkbox')?.checked;
+            const thankYouText = document.getElementById('personal-thank-you-text');
+
+            if (shouldBoost) {
+                supportPercent = Math.min(100, supportPercent + 5);
+                supporterCount += 1;
+                renderSupportProgress();
+            }
+
+            if (donorName) {
+                thankYouText.textContent = `Thank you so much, ${donorName}! Your kindness and support for my January 2027 educational tour are deeply appreciated. God bless you!`;
+            } else {
+                thankYouText.textContent = `Thank you so much! Your kindness and support for my January 2027 educational tour are deeply appreciated. God bless you!`;
+            }
+
+            document.getElementById('modal-form-view').classList.add('hidden');
+            document.getElementById('modal-success-view').classList.remove('hidden');
+            document.getElementById('donor-name').value = '';
+            document.getElementById('donor-message').value = '';
+        }
+    </script>
+</body>
+</html>
